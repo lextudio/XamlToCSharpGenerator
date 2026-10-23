@@ -32,10 +32,10 @@
          project - silently swallowed by MsBuildCompilationProvider's catch-all, which is why
          this went unnoticed until a real Uno.Sdk fixture project was opened from
          XamlLanguageServer.Uno (UnoDevelop's Uno/WinUI language server host). -->
-    <MicrosoftCodeAnalysisVersion Condition="'$(MicrosoftCodeAnalysisVersion)' == ''">5.3.0</MicrosoftCodeAnalysisVersion>
-    <!-- Cascades from the bump above: Microsoft.CodeAnalysis.Workspaces.MSBuild 5.3.0 requires
-         Microsoft.Extensions.Logging >= 9.0.0. -->
-    <MicrosoftExtensionsLoggingVersion Condition="'$(MicrosoftExtensionsLoggingVersion)' == ''">9.0.0</MicrosoftExtensionsLoggingVersion>
+    <MicrosoftCodeAnalysisVersion Condition="'$(MicrosoftCodeAnalysisVersion)' == ''">5.6.0</MicrosoftCodeAnalysisVersion>
+    <!-- Cascades from the bump above: Microsoft.CodeAnalysis.Workspaces.MSBuild 5.6.0 requires
+         Microsoft.Extensions.Logging >= 10.0.1. -->
+    <MicrosoftExtensionsLoggingVersion Condition="'$(MicrosoftExtensionsLoggingVersion)' == ''">10.0.1</MicrosoftExtensionsLoggingVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(IsPackable)' == 'true'">
